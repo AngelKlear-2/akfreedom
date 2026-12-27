@@ -1,5 +1,5 @@
 # vpn.txt Mixed
-# updated: 2026-12-27 14:58 ЕКБ
+# updated: 2026-12-27 21:54 ЕКБ
 # check: check-host.net RU + fresh sources
 
 hysteria2://b9e1971f-ba19-4c33-808f-7bc9d2eab835@89.125.48.138:443?security=tls&fm=%7B%7D&sni=nl2.nextgencloud.tech#🇳🇱 Нидерланды | Лучшие [HYSTERIA]
@@ -8,29 +8,31 @@ vless://b9e1971f-ba19-4c33-808f-7bc9d2eab835@89.22.232.117:443?encryption=none&s
 vless://b9e1971f-ba19-4c33-808f-7bc9d2eab835@179.198.49.84:47000?encryption=none&security=reality&sni=www.goo.gl&fp=firefox&pbk=EJrtmRT2Acb9nNj8Yc-nfPxRprxkF52zpDcnmJ0qNS0&sid=96bb9775a5&type=tcp&headerType=none#🇵🇱 Польша | Лучшие
 
 # === ОБХОД ===
-vless://2232d904-8e6a-4202-8240-6efd8aec02e9@lorettmay.top:443?security=tls&type=ws&sni=lorettmay.top&path=%2Fblog%2Fposts&alpn=http%2525252525252525252F1.1&fp=firefox#🇪🇺 Обход LTE
+vless://277dd0f2-2a43-43bd-b5f1-a5c5d44c3124@176.108.243.97:9881?type=grpc&security=reality&pbk=Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0&sid=aabb&sni=dl.google.com&mode=multi&serviceName=grpc-tunnel&fp=safari#🇪🇺 Обход LTE
+vless://4dde0df3-aa67-417c-882e-28beb3886961@pol.pinkweb.one:443/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=pol.pinkweb.one&fp=chrome&security=reality&pbk=WfCGASxNxAvNzJZH6Onu5HB2Nup4ZHB_Lpyru_1aqWA&sid=fbb0342cef1b13ea#🇪🇺 Обход LTE
+vless://f2ce33e5-7be5-4805-9120-144c60fe5f64@d25a96g.msk1.safetunn.shop:443?encryption=none&type=grpc&security=reality&sni=d25a96g.msk1.safetunn.shop&pbk=Fl62wnR1_qvDseDNr1rCWd-niC7deSm1Jv_FXE9OnQI&sid=890a27b8ffcdb47b&spx=%2F&serviceName=d69d255e3d5d&fp=firefox#🇪🇺 Обход LTE
 vless://68a67906-5b37-4779-a6cc-58a1655f18b4@mapzapravki.space:8443?type=raw&security=tls&flow=xtls-rprx-vision&fp=firefox&sni=lada.locallynet.org#🇪🇺 Обход LTE
-vless://4392b776-41a2-4300-b545-a3d2724b605b@51.250.41.199:443?security=reality&encryption=none&pbk=KYNrRy0ElOU9Hg5tmWRwpf-Ff3R8Gjcjdk91jZt2nGg&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cdn.tracker.yandex.net&sid=bb6c8a1e7c#🇪🇺 Обход LTE
+vless://2797a040-443c-4249-ab49-546b37519642@90.156.218.131:443?flow=xtls-rprx-vision&encryption=none&type=raw&security=reality&fp=firefox&sni=eh.vk.com&pbk=CiWrWBKXgbKMGZPzTxsX05YsTc-_iDiiAIAHj3hReCU&sid=5c18a7d3263f1442#🇪🇺 Обход LTE
+vless://18b99163-5196-4ddc-85f8-8fdf5efdcd53@185.178.208.167:443?type=ws&security=tls&encryption=none&path=%2Fplayer%2Fcollect%2F9c8514f9552d%2F&host=stechnostore.life&sni=stechnostore.life&fp=edge&headerType=none#🇪🇺 Обход LTE
+vless://8a4fe9f3-4da3-4004-b721-cae64ff0d018@185.178.208.167:443?type=ws&security=tls&encryption=none&path=%2Fplayer%2Fcollect%2F9c8514f9552d%2F&host=stechnostore.life&sni=stechnostore.life&alpn=http%2F1.1&headerType=none&fp=safari#🇪🇺 Обход LTE
+vless://2232d904-8e6a-4202-8240-6efd8aec02e9@lorettmay.top:443?security=tls&type=ws&sni=lorettmay.top&path=%2Fblog%2Fposts#🇪🇺 Обход LTE
 vless://2232d904-8e6a-4202-8240-6efd8aec02e9@lorettmay.top:443?security=tls&type=ws&sni=lorettmay.top&path=%2Fblog%2Fposts&alpn=http%25252F1.1&fp=ios#🇪🇺 Обход LTE
-vless://68a67906-5b37-4779-a6cc-58a1655f18b4@mapzapravki.space:8443?&security=tls&flow=xtls-rprx-vision&fp=firefox&sni=lada.locallynet.org&type=tcp&headerType=none&host=mapzapravki.space&path=%2F#🇪🇺 Обход LTE
-vless://27653b37-603c-4c90-b1f5-25c4d23f8932@renderer-bridge-2-133.mirra.now:443?mode=gun&security=tls&serviceName=VideoRenderer&sni=renderer-bridge-2-133.mirra.now&type=grpc&fp=safari#🇪🇺 Обход LTE
-vless://18b99163-5196-4ddc-85f8-8fdf5efdcd53@185.178.208.167:443?type=ws&security=tls&encryption=none&path=%2Fplayer%2Fcollect%2F9c8514f9552d%2F&host=stechnostore.life&sni=stechnostore.life&fp=qq&alpn=http%2F1.1&headerType=none#🇪🇺 Обход LTE
-vless://27653b37-603c-4c90-b1f5-25c4d23f8932@renderer-bridge-2-133.mirra.now:443?security=tls&type=grpc&sni=renderer-bridge-2-133.mirra.now&serviceName=VideoRenderer&alpn=h2#🇪🇺 Обход LTE
-vless://8a4fe9f3-4da3-4004-b721-cae64ff0d018@185.178.208.167:443?encryption=none&fp=firefox&host=stechnostore.life&path=%2Fplayer%2Fcollect%2F9c8514f9552d%2F&security=tls&sni=stechnostore.life&type=ws#🇪🇺 Обход LTE
+vless://f2ce33e5-7be5-4805-9120-144c60fe5f64@d25a96g.msk1.safetunn.shop:443?encryption=none&type=grpc&security=reality&sni=d25a96g.msk1.safetunn.shop&pbk=Fl62wnR1_qvDseDNr1rCWd-niC7deSm1Jv_FXE9OnQI&sid=890a27b8ffcdb47b&spx=%2F&serviceName=d69d255e3d5d&fp=edge#🇪🇺 Обход LTE
+vless://2232d904-8e6a-4202-8240-6efd8aec02e9@lorettmay.top:443?security=tls&type=ws&sni=lorettmay.top&path=%2Fblog%2Fposts&alpn=http%252525252525252F1.1&fp=ios#🇪🇺 Обход LTE
+vless://95f85937-7b95-45c4-8d69-95da6a978569@chat.gpt.prem-ai.shop:443?encryption=none&type=ws&security=tls&sni=chat.gpt.prem-ai.shop&fp=chrome&alpn=http/1.1&path=/gateway/v1/ws/791f9a4d19f715c2ffaedfbaf99d88bd#🇪🇺 Обход LTE
+vless://0aaafbdc-d703-40f4-b014-2102008f1235@0b608dt.msk1.safetunn.shop:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=0b608dt.msk1.safetunn.shop&pbk=Z3yastD5Bc7kIVHtsDS9oQ_B2b18BySz7XUsax3RWBk&sid=6a573e711158b083&spx=%2F&fp=safari#🇪🇺 Обход LTE
+vless://277dd0f2-2a43-43bd-b5f1-a5c5d44c3124@176.108.243.97:9881?type=grpc&security=reality&pbk=Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0&sid=aabb&sni=dl.google.com&mode=multi&serviceName=grpc-tunnel&fp=android#🇪🇺 Обход LTE
+vless://cc762291-9400-426b-893d-c946555e8686@77.91.73.95:2052?security=reality&sni=yandex.ru&pbk=Pb0_xBwmabYtYyVWPCd8ENskuoSbEwtLJb5zn8IgLFE&sid=43b5e04a6685f2de&type=grpc&serviceName=api.v2.Channel&fp=edge#🇪🇺 Обход LTE
+vless://27653b37-603c-4c90-b1f5-25c4d23f8932@renderer-bridge-2-133.mirra.now:443?type=grpc&encryption=none&serviceName=VideoRenderer&path=VideoRenderer&sni=renderer-bridge-2-133.mirra.now&security=tls&alpn=h2&fp=ios#🇪🇺 Обход LTE
 vless://2232d904-8e6a-4202-8240-6efd8aec02e9@lorettmay.top:443?security=tls&type=ws&sni=lorettmay.top&path=%2Fblog%2Fposts&alpn=http%25252525252525252F1.1#🇪🇺 Обход LTE
-vless://80f2c605-cc9a-4abc-8b4d-1399ebf6478e@83.166.233.89:443?flow=xtls-rprx-vision&security=reality&sni=netherlands.daugava-analytics.com&pbk=qutyLMnGbWbljzzSZZNAAnMvv-JNq6lD-GxMh33bon8&sid=e19a2a11411fb1fa&fp=qq#🇪🇺 Обход LTE
-vless://2232d904-8e6a-4202-8240-6efd8aec02e9@lorettmay.top:443?security=tls&type=ws&sni=lorettmay.top&path=%2Fblog%2Fposts&alpn=http%2525252525252525252F1.1&fp=android#🇪🇺 Обход LTE
-vless://68a67906-5b37-4779-a6cc-58a1655f18b4@mapzapravki.space:8443?alpn=h2%2Chttp%2F1.1&encryption=none&flow=xtls-rprx-vision&security=tls&sni=lada.locallynet.org&type=tcp&fp=safari#🇪🇺 Обход LTE
-vless://68a67906-5b37-4779-a6cc-58a1655f18b4@mapzapravki.space:8443?alpn=h2%2Chttp%2F1.1&encryption=none&flow=xtls-rprx-vision&security=tls&sni=lada.locallynet.org&type=tcp&fp=edge#🇪🇺 Обход LTE
-vless://2232d904-8e6a-4202-8240-6efd8aec02e9@lorettmay.top:443?path=%2Fblog%2Fposts&security=tls&sni=lorettmay.top&type=ws&fp=chrome#🇪🇺 Обход LTE
-vless://2232d904-8e6a-4202-8240-6efd8aec02e9@lorettmay.top:443?security=tls&type=ws&sni=lorettmay.top&path=%2Fblog%2Fposts&alpn=http%2525252F1.1&fp=edge#🇪🇺 Обход LTE
+vless://2232d904-8e6a-4202-8240-6efd8aec02e9@lorettmay.top:443?security=tls&type=ws&sni=lorettmay.top&path=%2Fblog%2Fposts&alpn=http%2525252525252F1.1&fp=ios#🇪🇺 Обход LTE
 
 # === АВТО-ОБХОД ===
-vless://54a84681-99f5-4cff-b42a-832746b0877d@104.21.90.210:443?security=tls&sni=xx.jimobenpao.com&type=ws&host=xx.jimobenpao.com&path=/&fp=chrome&alpn=http/1.1#🇪🇺 Авто-Обход LTE
+vless://d2285863-72f2-4ba5-8046-21f5066877ab@piracy-android.video-streams.org:443?type=ws&security=tls&path=/ws&sni=piracy-android.video-streams.org&fp=chrome#🇪🇺 Авто-Обход LTE
+vless://54a84681-99f5-4cff-b42a-832746b0877d@188.114.98.0:443?type=ws&security=tls&sni=xx.jimobenpao.com&path=/&host=xx.jimobenpao.com#🇪🇺 Авто-Обход LTE
+vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@188.114.97.6:2083?security=tls&sni=site.check-looks.space&fp=chrome&type=ws&host=site.check-looks.space&packetEncoding=xudp&encryption=none#🇪🇺 Авто-Обход LTE
+vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@172.67.156.147:443?host=jp3.yohototo.top&path=%2Ftyxyws&security=tls&sni=jp3.yohototo.top&type=ws&fp=qq#🇪🇺 Авто-Обход LTE
+vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@188.114.99.137:2083?security=tls&encryption=none&fp=firefox&type=ws&sni=site.check-looks.space&host=site.check-looks.space&path=%2F&alpn=http%2F1.1#🇪🇺 Авто-Обход LTE
 vless://54a84681-99f5-4cff-b42a-832746b0877d@172.66.1.211:443?path=%2F&security=tls&alpn=http%2F1.1&encryption=none&host=xx.jimobenpao.com&fp=chrome&type=ws&allowInsecure=0&sni=xx.jimobenpao.com#🇪🇺 Авто-Обход LTE
-vless://da3c03ea-a117-48c5-a303-5e3e338447b6@79.182.72.82:443?security=reality&sni=dcfa67x.nl16.dunmore.icu&fp=firefox&pbk=LtpXgGgRb-CpgkbUvklKscLl_P6ioOh5uhh9eZTjVE0&sid=9b82aefe2a59f8ef&type=xhttp&path=%2F&mode=auto#🇪🇺 Авто-Обход LTE
-vless://54a84681-99f5-4cff-b42a-832746b0877d@104.18.47.36:443?encryption=none&security=tls&sni=xx.jimobenpao.com&fp=chrome&alpn=http%2F1.1&type=ws&host=xx.jimobenpao.com&path=%2F&insecure=0#🇪🇺 Авто-Обход LTE
-vless://54a84681-99f5-4cff-b42a-832746b0877d@104.18.37.154:443?type=ws&security=tls&fp=chrome&sni=xx.jimobenpao.com&host=xx.jimobenpao.com&allowInsecure=0&insecure=0#🇪🇺 Авто-Обход LTE
-vless://bb92a111-892e-48a9-ab64-18e263edd643@104.17.70.206:8443?&security=tls&fp=chrome&sni=freenettunneling.sahanwickraramasinghe.tech&type=ws&headerType=none&host=freenettunneling.sahanwickraramasinghe.tech&path=%2F#🇪🇺 Авто-Обход LTE
-vless://54a84681-99f5-4cff-b42a-832746b0877d@104.21.7.133:443?path=%2F&security=tls&alpn=http%2F1.1&encryption=none&host=xx.jimobenpao.com&fp=chrome&type=ws&allowInsecure=0&sni=xx.jimobenpao.com#🇪🇺 Авто-Обход LTE
-vless://54a84681-99f5-4cff-b42a-832746b0877d@www.price.com.hk:443?type=ws&security=tls&sni=xx.jimobenpao.com&path=%2F&host=xx.jimobenpao.com#🇪🇺 Авто-Обход LTE
+vless://d2285863-72f2-4ba5-8046-21f5066877ab@piracy-android.video-streams.org:443?type=ws&security=tls&sni=piracy-android.video-streams.org&fp=chrome&alpn=http%2F1.1&host=piracy-android.video-streams.org&path=%2Fws#🇪🇺 Авто-Обход LTE
+vless://54a84681-99f5-4cff-b42a-832746b0877d@104.18.93.7:443?security=tls&fp=chrome&alpn=http/1.1&sni=xx.jimobenpao.com&type=ws&headerType=none&host=xx.jimobenpao.com&path=/#🇪🇺 Авто-Обход LTE
